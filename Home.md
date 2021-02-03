@@ -1,1 +1,7 @@
-Welcome to the web-programming wiki!
+## Welcome to the web-programming wiki!
+
+* [ICP1](https://github.com/chravi414/web-programming/wiki/ICP1)
+
+* [ICP2](https://github.com/chravi414/web-programming/wiki/ICP2)
+
+* [ICP3](https://github.com/chravi414/web-programming/wiki/ICP3)
