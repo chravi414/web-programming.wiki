@@ -9,3 +9,5 @@
 * [ICP4](https://github.com/chravi414/web-programming/wiki/ICP4)
 
 * [ICP5](https://github.com/chravi414/web-programming/wiki/ICP5)
+
+* [ICP6](https://github.com/chravi414/web-programming/wiki/ICP6)
